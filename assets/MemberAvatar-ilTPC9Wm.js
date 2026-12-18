@@ -1,0 +1,1 @@
+import{A as e,T as t,gt as n,mt as r,z as i}from"./index-BJiuGHIn.js";var a=e({__name:`MemberAvatar`,props:{member:{}},setup(e){return(a,o)=>(i(),t(`span`,{class:r([`avatar`,e.member.tone]),"aria-hidden":`true`},n(Array.from(e.member.name)[0]),3))}});export{a as t};
