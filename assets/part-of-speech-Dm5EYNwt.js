@@ -1,0 +1,1 @@
+function e(e,t){let n=t?.trim();return e&&n?`${e}（${n}）`:e}export{e as t};

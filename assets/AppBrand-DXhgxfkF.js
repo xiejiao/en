@@ -1,0 +1,1 @@
+import{A as e,S as t,T as n,k as r,z as i}from"./index-B5RNHe8C.js";import{t as a}from"./AppIcon-C6JWryPj.js";var o={class:`brand`},s={class:`brand-icon`},c=e({__name:`AppBrand`,setup(e){return(e,c)=>(i(),n(`span`,o,[t(`span`,s,[r(a,{name:`book`,size:22})]),c[0]||=t(`span`,null,`词汇课间`,-1)]))}});export{c as t};
